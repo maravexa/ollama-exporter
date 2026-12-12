@@ -40,7 +40,7 @@ See `internal/collector/native_tokens_test.go`, `proxy_request_lifecycle_test.go
 and `docs/metrics.md` when modifying terminal-response accounting.
 
 ## Go Conventions
-- Use the Go version declared in `go.mod` (currently 1.26.10).
+- Use the Go version declared in `go.mod` (currently 1.26.12).
 - Module path: `github.com/maravexa/ollama-exporter`
 - Keep dependencies minimal. `go.mod` is authoritative; the project also uses Prometheus remote-write dependencies and snappy. Do not introduce unnecessary libraries.
 - No global state — pass dependencies explicitly

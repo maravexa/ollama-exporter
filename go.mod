@@ -1,6 +1,6 @@
 module github.com/maravexa/ollama-exporter
 
-go 1.26.10
+go 1.26.12
 
 require (
 	github.com/golang/snappy v1.0.0

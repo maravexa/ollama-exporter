@@ -50,7 +50,7 @@ extracting a binary, run it with a configuration file:
 ```
 
 To build the current source, use the Go version declared in [go.mod](go.mod)
-(currently 1.26.10):
+(currently 1.26.12):
 
 ```bash
 git clone https://github.com/maravexa/ollama-exporter.git
