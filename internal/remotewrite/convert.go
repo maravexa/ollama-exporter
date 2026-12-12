@@ -16,9 +16,8 @@ import (
 // Labels is a sorted, deduplicated list of label name/value pairs used as
 // the external_labels set merged onto every emitted series.
 //
-// We deliberately do not depend on github.com/prometheus/prometheus/model/labels
-// because that package transitively pulls github.com/grafana/regexp, which
-// violates the exporter's minimal-dependency policy.
+// The exporter uses prompb.Label directly. Prompb also brings in
+// Prometheus model/labels and its github.com/grafana/regexp dependency.
 type Labels []prompb.Label
 
 // NewLabels returns a Labels built from a string map, sorted by name.
